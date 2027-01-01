@@ -1,0 +1,1 @@
+TypeScript CLI reading feed reader package.json dependencies from stdin to audit license strings as plain text lines with strict non-zero exit codes.
